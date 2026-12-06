@@ -5,7 +5,16 @@
 I build modern Android apps and useful digital experiences, with a focus on clean interfaces and practical tools.
 
 ### Skills
-`Kotlin` · `Android` · `Jetpack Compose` · `Material 3` · `Gemini API` · `Web Design` · `UI/UX`
+
+<p align="left">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img alt="Material 3" src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
+  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</p>
+
+🌐 **Web Design** &nbsp; 🎨 **UI/UX**
 
 ### Featured Projects
 
