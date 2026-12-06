@@ -14,4 +14,4 @@ I build modern Android apps and useful digital experiences, with a focus on clea
 - [Studio-Pro](https://github.com/TAFJIL309/Studio-Pro) — Android photo-editing app.
 
 ### Contact
-Connect with me on [GitHub](https://github.com/TAFJIL309) or email id tafjil@gmial.co.
+Connect with me on [GitHub](https://github.com/TAFJIL309) or email id tafjil@gmial.com.
