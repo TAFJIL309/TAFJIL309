@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Tafzil — Android app developer and web developer</title>
+  <desc id="desc">A dark navy and teal developer banner with a code window motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071525"/>
+      <stop offset="55%" stop-color="#0b2030"/>
+      <stop offset="100%" stop-color="#082c3b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7dd3fc" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="1000" cy="155" r="230" fill="url(#glow)"/>
+  <circle cx="1010" cy="160" r="88" fill="#14b8a6" opacity=".12" filter="url(#softGlow)"/>
+  <path d="M0 278C208 222 340 312 568 251S923 151 1200 213" fill="none" stroke="#22d3ee" stroke-opacity=".15" stroke-width="2"/>
+  <path d="M0 294C258 241 362 319 614 267S982 179 1200 231" fill="none" stroke="#2dd4bf" stroke-opacity=".12" stroke-width="2"/>
+
+  <text x="76" y="83" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">ANDROID APPS  ·  WEB  ·  UI/UX</text>
+  <text x="72" y="158" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="1">TAFZIL</text>
+  <text x="78" y="207" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="23">Android apps &amp; web experiences</text>
+  <text x="78" y="246" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Thoughtful design. Useful software. Always learning.</text>
+
+  <g>
+    <rect x="817" y="53" width="306" height="214" rx="18" fill="#07111f" fill-opacity=".88" stroke="#2dd4bf" stroke-opacity=".45"/>
+    <circle cx="843" cy="78" r="5" fill="#fb7185"/>
+    <circle cx="861" cy="78" r="5" fill="#fbbf24"/>
+    <circle cx="879" cy="78" r="5" fill="#34d399"/>
+    <text x="904" y="83" fill="#64748b" font-family="Consolas, monospace" font-size="13">~/tafzil</text>
+    <path d="M840 99H1100" stroke="#1e293b"/>
+    <text x="847" y="137" fill="#67e8f9" font-family="Consolas, monospace" font-size="18">const build = () =&gt; {</text>
+    <text x="867" y="171" fill="#c4b5fd" font-family="Consolas, monospace" font-size="18">apps + web</text>
+    <text x="847" y="205" fill="#a5f3fc" font-family="Consolas, monospace" font-size="18">return "useful";</text>
+    <text x="847" y="239" fill="#67e8f9" font-family="Consolas, monospace" font-size="18">};</text>
+  </g>
+</svg>
