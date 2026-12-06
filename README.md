@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Tafzil 👋
+<img src="./profile/header.svg" alt="Tafzil — Android apps, web development and UI/UX" width="100%" />
 
 ### Android App Developer & Designer · Web Developer
 
-I build useful Android apps and clean web experiences, with a focus on intuitive UI and practical features.
+I build practical Android apps and polished web experiences with clear, thoughtful interfaces.
 
 <a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -19,25 +19,14 @@ I build useful Android apps and clean web experiences, with a focus on intuitive
 
 ## 👋 About Me
 
-- 📱 I design and build Android apps with Kotlin and Jetpack Compose.
-- 🌐 I create web experiences with HTML, CSS, and JavaScript.
-- 🎨 I enjoy shaping simple, clear UI/UX for everyday problems.
-- ✨ My projects include AI-powered image editing and business billing tools.
-
-## 🌐 Socials
-
-<p>
-  <a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Tafgil%20Rabbani-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:tafjil@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-tafjil%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" />
-  </a>
-</p>
+- 📱 Android app development and design with Kotlin and Jetpack Compose
+- 🌐 Web development with HTML, CSS, and JavaScript
+- 🎨 UI/UX focused on simple, useful experiences
+- ✨ AI-powered creative tools and business applications
 
 ## 🛠 Tech Stack
 
-<p>
+<p align="center">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
@@ -50,6 +39,31 @@ I build useful Android apps and clean web experiences, with a focus on intuitive
   <img alt="UI/UX Design" src="https://img.shields.io/badge/UI%2FUX-Design-FF6B6B?style=for-the-badge" />
 </p>
 
+## 🚀 Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/TAFJIL309/Photo-editor-">🎨 AI Creative Studio</a></h3>
+      <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
+      <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Gemini API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/TAFJIL309/Mobile-World-Billing">🧾 Mobile World Billing</a></h3>
+      <p>Business billing app for GST invoices, IMEI tracking, inventory, purchase bill scanning, repair jobs, and staff management.</p>
+      <p><a href="https://github.com/TAFJIL309/Mobile-World-Billing">View project →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/TAFJIL309/Studio-Pro">🖼️ Studio-Pro</a></h3>
+      <p>Android photo-editing app focused on creative image tools.</p>
+      <p><a href="https://github.com/TAFJIL309/Studio-Pro">View project →</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -57,16 +71,15 @@ I build useful Android apps and clean web experiences, with a focus on intuitive
   <img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
 </p>
 
-## 🚀 Featured Projects
+<div align="center">
 
-### [AI Creative Studio](https://github.com/TAFJIL309/Photo-editor-)
-AI-powered Android image editor for image transformations, mask-based brush editing, and generative fill.
+### Let’s connect
 
-**Built with:** Kotlin · Jetpack Compose · Material Design 3 · Gemini API
+<a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
+  <img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Tafgil%20Rabbani-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:tafjil@gmail.com">
+  <img alt="Email address" src="https://img.shields.io/badge/Email-tafjil%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" />
+</a>
 
-### [Mobile World Billing](https://github.com/TAFJIL309/Mobile-World-Billing)
-Billing and inventory app with GST invoices, IMEI tracking, purchase bill scanning, repair jobs, and staff management.
-
-### [Studio-Pro](https://github.com/TAFJIL309/Studio-Pro)
-Android photo-editing app.
-
+</div>
