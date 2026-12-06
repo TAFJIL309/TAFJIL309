@@ -53,8 +53,8 @@ I build useful Android apps and clean web experiences, with a focus on intuitive
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" alt="Tafzil's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TAFJIL309&show_icons=true&hide_rank=true&theme=tokyonight" />
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TAFJIL309&layout=compact&theme=tokyonight" />
+  <img height="170" alt="Tafzil's GitHub stats" src="./profile/stats.svg" />
+  <img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
 </p>
 
 ## 🚀 Featured Projects
