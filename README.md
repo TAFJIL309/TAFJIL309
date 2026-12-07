@@ -73,9 +73,9 @@ I build practical Android apps, create polished web experiences, and work with d
 
 <table>
   <tr>
-    <td width="30%" valign="middle">
+    <td width="30%" align="center" valign="middle">
       <a href="https://github.com/TAFJIL309/Photo-editor-">
-        <img src="./profile/project-ai.png" alt="Abstract AI image editing artwork" width="100%" />
+        <img src="./profile/project-ai.png" alt="AI Creative Studio app icon" width="112" />
       </a>
     </td>
     <td valign="middle">
@@ -86,9 +86,9 @@ I build practical Android apps, create polished web experiences, and work with d
     </td>
   </tr>
   <tr>
-    <td width="30%" valign="middle">
+    <td width="30%" align="center" valign="middle">
       <a href="https://github.com/TAFJIL309/Mobile-World-Billing">
-        <img src="./profile/project-billing.png" alt="Abstract mobile billing and inventory artwork" width="100%" />
+        <img src="./profile/project-billing.png" alt="Mobile World Billing app icon" width="112" />
       </a>
     </td>
     <td valign="middle">
@@ -98,9 +98,9 @@ I build practical Android apps, create polished web experiences, and work with d
     </td>
   </tr>
   <tr>
-    <td width="30%" valign="middle">
+    <td width="30%" align="center" valign="middle">
       <a href="https://github.com/TAFJIL309/Studio-Pro">
-        <img src="./profile/project-studio.png" alt="Abstract photo studio and creative editing artwork" width="100%" />
+        <img src="./profile/project-studio.png" alt="Studio-Pro app icon" width="112" />
       </a>
     </td>
     <td valign="middle">
@@ -136,5 +136,6 @@ I build practical Android apps, create polished web experiences, and work with d
 <sub>Thoughtful design. Organized data. Useful software.</sub>
 
 </div>
+
 
 
