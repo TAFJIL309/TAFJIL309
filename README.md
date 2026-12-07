@@ -6,11 +6,19 @@
 
 I build practical Android apps, create polished web experiences, and work with data to solve everyday problems.
 
+<a href="#about-me">About</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
+<a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#github-stats">GitHub stats</a> &nbsp;·&nbsp;
+<a href="#lets-connect">Contact</a>
+
+<br /><br />
+
 <a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:tafjil@gmail.com">
-  <img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img alt="Contact by email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -48,15 +56,23 @@ I build practical Android apps, create polished web experiences, and work with d
 
 ### 📊 Data & Analytics
 
-<p align="center">
-  📥 <strong>Data Collection</strong> &nbsp; · &nbsp; 🔄 <strong>Data Sorting</strong> &nbsp; · &nbsp; 🗂️ <strong>Data Management</strong> &nbsp; · &nbsp; 📈 <strong>Data Analysis</strong>
-</p>
+<div align="center">
+
+📥 <strong>Data Collection</strong> &nbsp;·&nbsp;
+🔄 <strong>Data Sorting</strong> &nbsp;·&nbsp;
+🗂️ <strong>Data Management</strong> &nbsp;·&nbsp;
+📈 <strong>Data Analysis</strong>
+
+</div>
 
 ### 🎨 Design
 
-<p align="center">
-  🎨 <strong>UI/UX Design</strong> &nbsp; · &nbsp; 📐 <strong>App &amp; Web Interface Design</strong>
-</p>
+<div align="center">
+
+🎨 <strong>UI/UX Design</strong> &nbsp;·&nbsp;
+📐 <strong>App &amp; Web Interface Design</strong>
+
+</div>
 
 ## 🚀 Selected Projects
 
@@ -66,29 +82,37 @@ I build practical Android apps, create polished web experiences, and work with d
       <h3><a href="https://github.com/TAFJIL309/Photo-editor-">🎨 AI Creative Studio</a></h3>
       <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
       <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Gemini API</code></p>
+      <a href="https://github.com/TAFJIL309/Photo-editor-">Explore project ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/TAFJIL309/Mobile-World-Billing">🧾 Mobile World Billing</a></h3>
       <p>Business billing app for GST invoices, IMEI tracking, inventory, purchase bill scanning, repair jobs, and staff management.</p>
-      <p><a href="https://github.com/TAFJIL309/Mobile-World-Billing">View project →</a></p>
+      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">Explore project ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/TAFJIL309/Studio-Pro">🖼️ Studio-Pro</a></h3>
       <p>Android photo-editing app focused on creative image tools.</p>
-      <p><a href="https://github.com/TAFJIL309/Studio-Pro">View project →</a></p>
+      <a href="https://github.com/TAFJIL309/Studio-Pro">Explore project ↗</a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>⌁ More in the lab</h3>
+      <p>Browse the repositories for more experiments and builds.</p>
+      <a href="https://github.com/TAFJIL309?tab=repositories">View all repositories ↗</a>
+    </td>
   </tr>
 </table>
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" alt="Tafzil's GitHub stats" src="./profile/stats.svg" />
-  <img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
-</p>
+<div align="center">
+
+<img height="170" alt="Tafzil's GitHub statistics" src="./profile/stats.svg" />
+&nbsp;&nbsp;
+<img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
+
+</div>
 
 <div align="center">
 
@@ -101,4 +125,8 @@ I build practical Android apps, create polished web experiences, and work with d
   <img alt="Email address" src="https://img.shields.io/badge/Email-tafjil%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" />
 </a>
 
+<br /><br />
+<sub>Thoughtful design. Organized data. Useful software.</sub>
+
 </div>
+
