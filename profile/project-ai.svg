@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">AI Creative Studio project artwork</title>
+  <desc id="desc">Abstract image editing panel with a glowing mountain scene, selection frame, and AI sparkle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10142a"/><stop offset="1" stop-color="#192848"/></linearGradient>
+    <linearGradient id="scene" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28d9d0"/><stop offset=".5" stop-color="#6556dd"/><stop offset="1" stop-color="#f58fbb"/></linearGradient>
+    <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#63f5d2"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="720" height="300" rx="24" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#b8c9e6"><path d="M0 60H720M0 120H720M0 180H720M0 240H720"/><path d="M90 0V300M180 0V300M270 0V300M360 0V300M450 0V300M540 0V300M630 0V300"/></g>
+  <rect x="34" y="34" width="652" height="232" rx="18" fill="#0a1020" stroke="#63f5d2" stroke-opacity=".4"/>
+  <rect x="58" y="58" width="372" height="184" rx="13" fill="url(#scene)"/>
+  <circle cx="340" cy="99" r="24" fill="#ffe9a8" opacity=".9"/>
+  <path d="M58 205 158 115l72 66 59-54 141 115H58Z" fill="#10233c" opacity=".82"/>
+  <path d="M58 219 175 155l58 46 73-72 124 112H58Z" fill="#0b1528" opacity=".75"/>
+  <rect x="78" y="77" width="330" height="146" rx="9" fill="none" stroke="#fff" stroke-opacity=".75" stroke-dasharray="7 6"/>
+  <g transform="translate(493 76)">
+    <rect width="160" height="36" rx="9" fill="#131f36"/><circle cx="19" cy="18" r="5" fill="#63f5d2"/><rect x="34" y="14" width="82" height="7" rx="3.5" fill="#8296b4"/>
+    <rect y="54" width="160" height="12" rx="6" fill="#24324c"/><rect y="54" width="107" height="12" rx="6" fill="url(#glow)"/>
+    <rect y="79" width="70" height="28" rx="8" fill="#202d47"/><rect x="80" y="79" width="80" height="28" rx="8" fill="#202d47"/>
+    <path d="M19 138 24 151l13 5-13 5-5 13-5-13-13-5 13-5Z" fill="#63f5d2"/>
+    <path d="M114 126 117 134l8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#a78bfa"/>
+  </g>
+  <text x="58" y="284" fill="#63f5d2" font-family="Consolas,monospace" font-size="12" letter-spacing="2">01 / AI IMAGE EDITING</text>
+</svg>
+
