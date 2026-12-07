@@ -75,7 +75,7 @@ I build practical Android apps, create polished web experiences, and work with d
   <tr>
     <td width="30%" valign="middle">
       <a href="https://github.com/TAFJIL309/Photo-editor-">
-        <img src="./profile/project-ai.svg" alt="Abstract AI image editing artwork" width="100%" />
+        <img src="./profile/project-ai.png" alt="Abstract AI image editing artwork" width="100%" />
       </a>
     </td>
     <td valign="middle">
@@ -88,7 +88,7 @@ I build practical Android apps, create polished web experiences, and work with d
   <tr>
     <td width="30%" valign="middle">
       <a href="https://github.com/TAFJIL309/Mobile-World-Billing">
-        <img src="./profile/project-billing.svg" alt="Abstract mobile billing and inventory artwork" width="100%" />
+        <img src="./profile/project-billing.png" alt="Abstract mobile billing and inventory artwork" width="100%" />
       </a>
     </td>
     <td valign="middle">
@@ -100,7 +100,7 @@ I build practical Android apps, create polished web experiences, and work with d
   <tr>
     <td width="30%" valign="middle">
       <a href="https://github.com/TAFJIL309/Studio-Pro">
-        <img src="./profile/project-studio.svg" alt="Abstract photo studio and creative editing artwork" width="100%" />
+        <img src="./profile/project-studio.png" alt="Abstract photo studio and creative editing artwork" width="100%" />
       </a>
     </td>
     <td valign="middle">
@@ -136,4 +136,5 @@ I build practical Android apps, create polished web experiences, and work with d
 <sub>Thoughtful design. Organized data. Useful software.</sub>
 
 </div>
+
 
