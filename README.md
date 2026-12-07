@@ -59,12 +59,17 @@ I build practical Android apps, create polished web experiences, and work with d
     <td width="50%" valign="top">
       <h3>📊 &nbsp; DATA ANALYTICS</h3>
       <p><sub>From collection to useful insights</sub></p>
-      <code>COLLECT</code> &nbsp; <code>SORT</code> &nbsp; <code>MANAGE</code> &nbsp; <code>ANALYZE</code>
+      <img alt="Data collection" src="https://img.shields.io/badge/COLLECT-06A77D?style=flat-square&amp;labelColor=111827" />
+<img alt="Data sorting" src="https://img.shields.io/badge/SORT-2196F3?style=flat-square&amp;labelColor=111827" />
+<img alt="Data management" src="https://img.shields.io/badge/MANAGE-F59E0B?style=flat-square&amp;labelColor=111827" />
+<img alt="Data analysis" src="https://img.shields.io/badge/ANALYZE-8B5CF6?style=flat-square&amp;labelColor=111827" />
     </td>
     <td width="50%" valign="top">
       <h3>🎨 &nbsp; PRODUCT DESIGN</h3>
       <p><sub>Simple, useful interfaces for apps and web</sub></p>
-      <code>UI/UX</code> &nbsp; <code>APP INTERFACES</code> &nbsp; <code>WEB INTERFACES</code>
+      <img alt="UI and UX design" src="https://img.shields.io/badge/UI%2FUX-DB2777?style=flat-square&amp;labelColor=111827" />
+<img alt="App interfaces" src="https://img.shields.io/badge/APP%20INTERFACES-7C3AED?style=flat-square&amp;labelColor=111827" />
+<img alt="Web interfaces" src="https://img.shields.io/badge/WEB%20INTERFACES-0891B2?style=flat-square&amp;labelColor=111827" />
     </td>
   </tr>
 </table>
@@ -130,6 +135,7 @@ I build practical Android apps, create polished web experiences, and work with d
 <sub>Thoughtful design. Organized data. Useful software.</sub>
 
 </div>
+
 
 
 
