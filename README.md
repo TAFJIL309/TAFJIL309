@@ -25,25 +25,37 @@ I build practical Android apps, create polished web experiences, and work with d
 - 🎨 UI/UX focused on simple, useful experiences
 - ✨ AI-powered creative tools and business applications
 
-## 🛠 Tech Stack
+## 🧰 Tech Stack
 
-<p align="center">
+### 📱 Android Development
+
+<p>
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
   <img alt="Material Design 3" src="https://img.shields.io/badge/Material%20Design%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
   <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</p>
+
+### 🌐 Web Development
+
+<p>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="UI/UX Design" src="https://img.shields.io/badge/UI%2FUX-Design-FF6B6B?style=for-the-badge" />
 </p>
 
-## 📚 Data Skills
+### 📊 Data & Analytics
 
 <p align="center">
   📥 <strong>Data Collection</strong> &nbsp; · &nbsp; 🔄 <strong>Data Sorting</strong> &nbsp; · &nbsp; 🗂️ <strong>Data Management</strong> &nbsp; · &nbsp; 📈 <strong>Data Analysis</strong>
+</p>
+
+### 🎨 Design
+
+<p align="center">
+  🎨 <strong>UI/UX Design</strong> &nbsp; · &nbsp; 📐 <strong>App &amp; Web Interface Design</strong>
 </p>
 
 ## 🚀 Selected Projects
