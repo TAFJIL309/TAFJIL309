@@ -33,73 +33,80 @@ I build practical Android apps, create polished web experiences, and work with d
 - 🎨 UI/UX focused on simple, useful experiences
 - ✨ AI-powered creative tools and business applications
 
-## 🧰 Tech Stack
-
-### 📱 Android Development
-
-<p>
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
-  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img alt="Material Design 3" src="https://img.shields.io/badge/Material%20Design%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
-  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-</p>
-
-### 🌐 Web Development
-
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### 📊 Data & Analytics
-
-<div align="center">
-
-📥 <strong>Data Collection</strong> &nbsp;·&nbsp;
-🔄 <strong>Data Sorting</strong> &nbsp;·&nbsp;
-🗂️ <strong>Data Management</strong> &nbsp;·&nbsp;
-📈 <strong>Data Analysis</strong>
-
-</div>
-
-### 🎨 Design
-
-<div align="center">
-
-🎨 <strong>UI/UX Design</strong> &nbsp;·&nbsp;
-📐 <strong>App &amp; Web Interface Design</strong>
-
-</div>
-
-## 🚀 Selected Projects
+## 🧩 Tech Stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/TAFJIL309/Photo-editor-">🎨 AI Creative Studio</a></h3>
-      <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
-      <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Gemini API</code></p>
-      <a href="https://github.com/TAFJIL309/Photo-editor-">Explore project ↗</a>
+      <h3>📱 &nbsp; ANDROID</h3>
+      <p><sub>Native apps · mobile UI · AI features</sub></p>
+      <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=101827" />
+      <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-346AC1?style=flat-square&logo=androidstudio&logoColor=white" />
+      <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+      <img alt="Material Design 3" src="https://img.shields.io/badge/Material%20Design%203-6750A4?style=flat-square&logo=materialdesign&logoColor=white" />
+      <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/TAFJIL309/Mobile-World-Billing">🧾 Mobile World Billing</a></h3>
+      <h3>🌐 &nbsp; WEB</h3>
+      <p><sub>Responsive pages · front-end development</sub></p>
+      <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=101827" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 &nbsp; DATA ANALYTICS</h3>
+      <p><sub>From collection to useful insights</sub></p>
+      <code>COLLECT</code> &nbsp; <code>SORT</code> &nbsp; <code>MANAGE</code> &nbsp; <code>ANALYZE</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 &nbsp; PRODUCT DESIGN</h3>
+      <p><sub>Simple, useful interfaces for apps and web</sub></p>
+      <code>UI/UX</code> &nbsp; <code>APP INTERFACES</code> &nbsp; <code>WEB INTERFACES</code>
+    </td>
+  </tr>
+</table>
+
+## ✨ Selected Projects
+
+<table>
+  <tr>
+    <td width="30%" valign="middle">
+      <a href="https://github.com/TAFJIL309/Photo-editor-">
+        <img src="./profile/project-ai.svg" alt="Abstract AI image editing artwork" width="100%" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>01 &nbsp; 🎨 AI Creative Studio</h3>
+      <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
+      <p><code>Kotlin</code> &nbsp; <code>Jetpack Compose</code> &nbsp; <code>Gemini API</code></p>
+      <a href="https://github.com/TAFJIL309/Photo-editor-">Explore project ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="30%" valign="middle">
+      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">
+        <img src="./profile/project-billing.svg" alt="Abstract mobile billing and inventory artwork" width="100%" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>02 &nbsp; 🧾 Mobile World Billing</h3>
       <p>Business billing app for GST invoices, IMEI tracking, inventory, purchase bill scanning, repair jobs, and staff management.</p>
       <a href="https://github.com/TAFJIL309/Mobile-World-Billing">Explore project ↗</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/TAFJIL309/Studio-Pro">🖼️ Studio-Pro</a></h3>
+    <td width="30%" valign="middle">
+      <a href="https://github.com/TAFJIL309/Studio-Pro">
+        <img src="./profile/project-studio.svg" alt="Abstract photo studio and creative editing artwork" width="100%" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>03 &nbsp; 🖼️ Studio-Pro</h3>
       <p>Android photo-editing app focused on creative image tools.</p>
       <a href="https://github.com/TAFJIL309/Studio-Pro">Explore project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⌁ More in the lab</h3>
-      <p>Browse the repositories for more experiments and builds.</p>
-      <a href="https://github.com/TAFJIL309?tab=repositories">View all repositories ↗</a>
     </td>
   </tr>
 </table>
