@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./profile/header.svg" alt="Tafzil — Android apps, web development and UI/UX" width="100%" />
+<img src="./profile/header.svg" alt="Tafzil — Android apps, web development and data analysis" width="100%" />
 
-### Android App Developer & Designer · Web Developer
+### Android App Developer & Designer · Web Developer · Data Analyst
 
-I build practical Android apps and polished web experiences with clear, thoughtful interfaces.
+I build practical Android apps, create polished web experiences, and work with data to solve everyday problems.
 
 <a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -21,6 +21,7 @@ I build practical Android apps and polished web experiences with clear, thoughtf
 
 - 📱 Android app development and design with Kotlin and Jetpack Compose
 - 🌐 Web development with HTML, CSS, and JavaScript
+- 📊 Data analysis, collection, sorting, and management
 - 🎨 UI/UX focused on simple, useful experiences
 - ✨ AI-powered creative tools and business applications
 
@@ -37,6 +38,12 @@ I build practical Android apps and polished web experiences with clear, thoughtf
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img alt="UI/UX Design" src="https://img.shields.io/badge/UI%2FUX-Design-FF6B6B?style=for-the-badge" />
+</p>
+
+## 📚 Data Skills
+
+<p align="center">
+  📥 <strong>Data Collection</strong> &nbsp; · &nbsp; 🔄 <strong>Data Sorting</strong> &nbsp; · &nbsp; 🗂️ <strong>Data Management</strong> &nbsp; · &nbsp; 📈 <strong>Data Analysis</strong>
 </p>
 
 ## 🚀 Selected Projects
