@@ -8,7 +8,7 @@ I build practical Android apps, create polished web experiences, and work with d
 
 <a href="#about-me">About</a> &nbsp;·&nbsp;
 <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
-<a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
 <a href="#github-stats">GitHub stats</a> &nbsp;·&nbsp;
 <a href="#lets-connect">Contact</a>
 
@@ -74,23 +74,35 @@ I build practical Android apps, create polished web experiences, and work with d
   </tr>
 </table>
 
-## ✨ Selected Projects
+## Featured Projects
+
+<p align="center"><sub>AI-powered tools and practical software built around everyday needs.</sub></p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/TAFJIL309/Photo-editor-"><img src="./profile/project-ai.png" alt="AI Creative Studio app icon" width="72" /></a></p>
-      <h3>🎨 AI Creative Studio</h3>
-      <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
-      <p><code>Kotlin</code> &nbsp; <code>Jetpack Compose</code> &nbsp; <code>Gemini API</code></p>
-      <a href="https://github.com/TAFJIL309/Photo-editor-">View project ↗</a>
+      <p align="center"><a href="https://github.com/TAFJIL309/Photo-editor-"><img src="./profile/project-ai.png" alt="AI Creative Studio app icon" width="88" /></a></p>
+      <p align="center"><img src="https://img.shields.io/badge/AI_%2F_ANDROID-7C3AED?style=flat-square&labelColor=111827" alt="AI Android project" /></p>
+      <h3 align="center">AI Creative Studio</h3>
+      <p align="center">An AI-powered Android editor for image transformations, mask-based brush edits, and generative fill.</p>
+      <p align="center">
+        <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+        <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+        <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      </p>
+      <p align="center"><a href="https://github.com/TAFJIL309/Photo-editor-">Explore project ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-"><img src="./profile/project-billing.png" alt="Rajan Motors ERP app icon" width="72" /></a></p>
-      <h3>🚘 RAJAN MOTORS ERP</h3>
-      <p>Automobile business ERP for GST billing, spare-parts inventory, customer ledgers, workshop jobs, and business reports.</p>
-      <p><code>GST Billing</code> &nbsp; <code>Inventory</code> &nbsp; <code>Workshop ERP</code></p>
-      <a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-">View project ↗</a>
+      <p align="center"><a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-"><img src="./profile/project-billing.png" alt="Rajan Motors ERP app icon" width="88" /></a></p>
+      <p align="center"><img src="https://img.shields.io/badge/AUTOMOTIVE_ERP-0891B2?style=flat-square&labelColor=111827" alt="Automotive ERP project" /></p>
+      <h3 align="center">RAJAN MOTORS ERP</h3>
+      <p align="center">A workshop and automobile ERP for GST billing, spare-parts inventory, customer ledgers, and job tracking.</p>
+      <p align="center">
+        <img alt="GST billing" src="https://img.shields.io/badge/GST_BILLING-0EA5E9?style=flat-square&labelColor=111827" />
+        <img alt="Inventory" src="https://img.shields.io/badge/INVENTORY-F59E0B?style=flat-square&labelColor=111827" />
+        <img alt="Workshop ERP" src="https://img.shields.io/badge/WORKSHOP_ERP-10B981?style=flat-square&labelColor=111827" />
+      </p>
+      <p align="center"><a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-">Explore project ↗</a></p>
     </td>
   </tr>
 </table>
