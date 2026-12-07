@@ -86,30 +86,15 @@ I build practical Android apps, create polished web experiences, and work with d
       <a href="https://github.com/TAFJIL309/Photo-editor-">View project ↗</a>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/TAFJIL309/Mobile-World-Billing"><img src="./profile/project-billing.png" alt="Mobile World Billing app icon" width="72" /></a></p>
-      <h3>🧾 Mobile World Billing</h3>
-      <p>Business billing app for GST invoices, IMEI tracking, inventory, purchase bill scanning, repair jobs, and staff management.</p>
-      <p><code>Billing</code> &nbsp; <code>Inventory</code> &nbsp; <code>Mobile</code></p>
-      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">View project ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/TAFJIL309/Studio-Pro"><img src="./profile/project-studio.png" alt="Studio-Pro app icon" width="72" /></a></p>
-      <h3>🖼️ Studio-Pro</h3>
-      <p>Android photo-editing app focused on creative image tools.</p>
-      <p><code>Android</code> &nbsp; <code>Photo editing</code></p>
-      <a href="https://github.com/TAFJIL309/Studio-Pro">View project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><br />🗂️</p>
-      <h3>More Projects</h3>
-      <p>Browse the repositories for more experiments and builds.</p>
-      <p><code>Explore</code> &nbsp; <code>Build</code> &nbsp; <code>Learn</code></p>
-      <a href="https://github.com/TAFJIL309?tab=repositories">View all repositories ↗</a>
+      <p align="center"><a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-"><img src="./profile/project-billing.png" alt="Rajan Motors ERP app icon" width="72" /></a></p>
+      <h3>🚘 RAJAN MOTORS ERP</h3>
+      <p>Automobile business ERP for GST billing, spare-parts inventory, customer ledgers, workshop jobs, and business reports.</p>
+      <p><code>GST Billing</code> &nbsp; <code>Inventory</code> &nbsp; <code>Workshop ERP</code></p>
+      <a href="https://github.com/TAFJIL309/rajan-motor-erp-billing-system-">View project ↗</a>
     </td>
   </tr>
 </table>
+
 ## 📊 GitHub Stats
 
 <div align="center">
