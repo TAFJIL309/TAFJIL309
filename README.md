@@ -73,44 +73,38 @@ I build practical Android apps, create polished web experiences, and work with d
 
 <table>
   <tr>
-    <td width="30%" align="center" valign="middle">
-      <a href="https://github.com/TAFJIL309/Photo-editor-">
-        <img src="./profile/project-ai.png" alt="AI Creative Studio app icon" width="112" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>01 &nbsp; 🎨 AI Creative Studio</h3>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/TAFJIL309/Photo-editor-"><img src="./profile/project-ai.png" alt="AI Creative Studio app icon" width="72" /></a></p>
+      <h3>🎨 AI Creative Studio</h3>
       <p>AI-powered Android image editor with image transformations, mask-based brush editing, and generative fill.</p>
       <p><code>Kotlin</code> &nbsp; <code>Jetpack Compose</code> &nbsp; <code>Gemini API</code></p>
-      <a href="https://github.com/TAFJIL309/Photo-editor-">Explore project ↗</a>
+      <a href="https://github.com/TAFJIL309/Photo-editor-">View project ↗</a>
     </td>
-  </tr>
-  <tr>
-    <td width="30%" align="center" valign="middle">
-      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">
-        <img src="./profile/project-billing.png" alt="Mobile World Billing app icon" width="112" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>02 &nbsp; 🧾 Mobile World Billing</h3>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/TAFJIL309/Mobile-World-Billing"><img src="./profile/project-billing.png" alt="Mobile World Billing app icon" width="72" /></a></p>
+      <h3>🧾 Mobile World Billing</h3>
       <p>Business billing app for GST invoices, IMEI tracking, inventory, purchase bill scanning, repair jobs, and staff management.</p>
-      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">Explore project ↗</a>
+      <p><code>Billing</code> &nbsp; <code>Inventory</code> &nbsp; <code>Mobile</code></p>
+      <a href="https://github.com/TAFJIL309/Mobile-World-Billing">View project ↗</a>
     </td>
   </tr>
   <tr>
-    <td width="30%" align="center" valign="middle">
-      <a href="https://github.com/TAFJIL309/Studio-Pro">
-        <img src="./profile/project-studio.png" alt="Studio-Pro app icon" width="112" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>03 &nbsp; 🖼️ Studio-Pro</h3>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/TAFJIL309/Studio-Pro"><img src="./profile/project-studio.png" alt="Studio-Pro app icon" width="72" /></a></p>
+      <h3>🖼️ Studio-Pro</h3>
       <p>Android photo-editing app focused on creative image tools.</p>
-      <a href="https://github.com/TAFJIL309/Studio-Pro">Explore project ↗</a>
+      <p><code>Android</code> &nbsp; <code>Photo editing</code></p>
+      <a href="https://github.com/TAFJIL309/Studio-Pro">View project ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><br />🗂️</p>
+      <h3>More Projects</h3>
+      <p>Browse the repositories for more experiments and builds.</p>
+      <p><code>Explore</code> &nbsp; <code>Build</code> &nbsp; <code>Learn</code></p>
+      <a href="https://github.com/TAFJIL309?tab=repositories">View all repositories ↗</a>
     </td>
   </tr>
 </table>
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -136,6 +130,7 @@ I build practical Android apps, create polished web experiences, and work with d
 <sub>Thoughtful design. Organized data. Useful software.</sub>
 
 </div>
+
 
 
 
