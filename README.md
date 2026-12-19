@@ -1,72 +1,34 @@
-<div align="center">
+<img src="./profile/header.svg" width="100%" alt="Tazil — Android, web and data" />
 
-<img src="./profile/header.svg" alt="Tazil — Android apps, web development and data analysis" width="100%" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:tafjil@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/TAFJIL309?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-### Hi, I’m Tazil
+I’m **Tazil**. I build Android apps with Kotlin and Jetpack Compose, design responsive websites, and analyze data.
 
-**Android App Developer · Web Developer · Data Analyst**
+## AI Creative Studio
 
-I build useful Android apps and web experiences, and work with data to find clear, practical insights.
+In my Android photo editor, a brushstroke tells Gemini **where to edit** and a prompt tells it **what to change**. Try brushing over the sky and asking for a starry night.
 
-<a href="#about-me">About</a> &nbsp;·&nbsp;
-<a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
-<a href="#featured-project">Featured project</a> &nbsp;·&nbsp;
-<a href="#github-stats">GitHub stats</a> &nbsp;·&nbsp;
-<a href="#lets-connect">Contact</a>
+<img src="./profile/studio.svg" width="100%" alt="Illustration of the comparison slider moving between daylight and a starry night over the same lighthouse" />
 
-<br /><br />
+Drag the slider in the app to compare the result with the original. You can also try the editing tools offline in mock mode.
 
-<a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">
-  <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:tafjil@gmail.com">
-  <img alt="Contact by email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[View project](https://github.com/TAFJIL309/Photo-editor-) &nbsp; · &nbsp; [Mask editor code](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/MaskEditorCanvas.kt) &nbsp; · &nbsp; [Slider code](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/ResultScreen.kt)
 
-</div>
+## Tools and skills
 
----
+- **Android** · Kotlin, Jetpack Compose, Material Design 3, Room, Gemini API
+- **Web** · HTML, CSS, JavaScript, responsive design
+- **Data** · Collection, organization and analysis
 
-## 👋 About Me
-
-- 📱 I build and design Android apps with Kotlin and Jetpack Compose.
-- 🌐 I create responsive web pages with HTML, CSS, and JavaScript.
-- 📊 I work with data collection, organization, and analysis.
-- 🎨 I care about clear, easy-to-use interfaces.
-- ✨ I’m interested in AI-powered creative tools and practical business software.
-
-## 🧩 Tech Stack
-
-**Android:** Kotlin · Android · Jetpack Compose · Material Design 3 · Gemini API  
-**Web:** HTML · CSS · JavaScript  
-**Data:** Data collection · organization · analysis  
-**Design:** UI/UX · mobile and web interfaces
-
-## 🚀 Featured Project
-
-### [AI Creative Studio](https://github.com/TAFJIL309/Photo-editor-)
-
-An AI-powered Android image editor with Gemini-assisted transformations, mask-based brush editing, and generative fill.
-
-**Built with:** Kotlin · Jetpack Compose · Material Design 3 · Gemini API
-
-[View the project on GitHub →](https://github.com/TAFJIL309/Photo-editor-)
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" alt="Tazil's GitHub statistics" src="./profile/stats.svg" />
-&nbsp;&nbsp;
-<img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
-
-</div>
-
-## 🤝 Let’s Connect
-
-<a href="https://www.linkedin.com/in/tafgil-rabbani-47837b245">LinkedIn</a> ·
-<a href="mailto:tafjil@gmail.com">Email</a>
-
-<div align="center">
-<sub>Thoughtful design. Useful software. Clear insights.</sub>
-</div>
+<details>
+  <summary><strong>GitHub activity and languages</strong></summary>
+  <br />
+  <p align="center">
+    <img src="./profile/stats.svg" width="304" alt="GitHub contribution statistics" />
+    <img src="./profile/top-langs.svg" width="300" alt="Languages used in my public repositories" />
+  </p>
+</details>
