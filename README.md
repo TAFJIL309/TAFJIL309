@@ -10,19 +10,24 @@ I’m **Tazil**. I build Android apps with Kotlin and Jetpack Compose, design re
 
 ## AI Creative Studio
 
-In my Android photo editor, a brushstroke tells Gemini **where to edit** and a prompt tells it **what to change**. Try brushing over the sky and asking for a starry night.
+In my Android photo editor, a brushstroke tells Gemini **where to edit** and a prompt tells it **what to change**. Brush over the sky and try *“Turn day into a starry night.”*
 
-<img src="./profile/studio.svg" width="100%" alt="Illustration of the comparison slider moving between daylight and a starry night over the same lighthouse" />
+<a href="https://github.com/TAFJIL309/Photo-editor-"><img src="./profile/studio.svg" width="100%" alt="Illustration of the comparison slider revealing the same lighthouse in daylight and at night" /></a>
 
-Drag the slider in the app to compare the result with the original. You can also try the editing tools offline in mock mode.
+Drag the slider in the app to compare both versions. You can also try the tools offline in mock mode.
 
-[Project](https://github.com/TAFJIL309/Photo-editor-) &nbsp; · &nbsp; [Mask editor](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/MaskEditorCanvas.kt) &nbsp; · &nbsp; [Slider](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/ResultScreen.kt)
+<p align="center">
+  <a href="https://github.com/TAFJIL309/Photo-editor-"><img src="./profile/project-link.svg" alt="Project" height="36" /></a>
+  <a href="https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/MaskEditorCanvas.kt"><img src="./profile/mask-link.svg" alt="Mask editor" height="36" /></a>
+  <a href="https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/ResultScreen.kt"><img src="./profile/slider-link.svg" alt="Slider" height="36" /></a>
+</p>
 
 ## Tools and skills
 
-- **Android** · Kotlin, Jetpack Compose, Material Design 3, Room, Gemini API
-- **Web** · HTML, CSS, JavaScript, responsive design
-- **Data** · Collection, organization and analysis
+<picture>
+  <source media="(max-width: 960px)" srcset="./profile/skills-mobile.svg" />
+  <img src="./profile/skills.svg" width="100%" alt="Android — Kotlin, Jetpack Compose, Material Design 3, Room and Gemini API. Web — HTML, CSS, JavaScript and responsive design. Data — collection, organization and analysis." />
+</picture>
 
 <details>
   <summary><strong>GitHub activity and languages</strong></summary>
