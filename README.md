@@ -25,7 +25,8 @@ Drag the slider in the app to compare both versions. You can also try the tools 
 ## Tools and skills
 
 <picture>
-  <source media="(max-width: 960px)" srcset="./profile/skills-mobile.svg" />
+  <source media="(max-width: 570px)" srcset="./profile/skills-mobile.svg" />
+  <source media="(max-width: 1000px)" srcset="./profile/skills-compact.svg" />
   <img src="./profile/skills.svg" width="100%" alt="Android — Kotlin, Jetpack Compose, Material Design 3, Room and Gemini API. Web — HTML, CSS, JavaScript and responsive design. Data — collection, organization and analysis." />
 </picture>
 
