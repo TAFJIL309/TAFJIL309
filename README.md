@@ -16,7 +16,7 @@ In my Android photo editor, a brushstroke tells Gemini **where to edit** and a p
 
 Drag the slider in the app to compare the result with the original. You can also try the editing tools offline in mock mode.
 
-[View project](https://github.com/TAFJIL309/Photo-editor-) &nbsp; · &nbsp; [Mask editor code](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/MaskEditorCanvas.kt) &nbsp; · &nbsp; [Slider code](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/ResultScreen.kt)
+[Project](https://github.com/TAFJIL309/Photo-editor-) &nbsp; · &nbsp; [Mask editor](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/MaskEditorCanvas.kt) &nbsp; · &nbsp; [Slider](https://github.com/TAFJIL309/Photo-editor-/blob/main/app/src/main/java/com/example/presentation/ResultScreen.kt)
 
 ## Tools and skills
 
